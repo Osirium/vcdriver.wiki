@@ -1,0 +1,26 @@
+## Virtual machine management: WinRM
+
+Remote windows machines can be managed with WinRM. 
+This method needs the two corresponding configuration values you can 
+find in the `[Virtual Machine Remote Management]` section of the 
+configuration (See [[Example 1|Example-1]]).
+
+The `winrm` method lets you run powershell scripts on the target 
+machine, using [pywinrm](https://pypi.python.org/pypi/pywinrm). 
+Additional pywinrm connection parameters can be passed as the 
+`winrm_kwargs` argument, which should be a dictionary.
+
+```python
+>>> from vcdriver.vm import VirtualMachine
+>>> from vcdriver.config import load
+>>> load('path/to/vcdriver.ini')
+>>> vm = VirtualMachine(name='vm_name', template='vm_template')
+>>> vm.create()
+Vcenter session opened with ID 52d75977-360d-0923-39ff-b914fd323d61
+Waiting for [Create virtual machine "vm_name" from template "vm_template"] ... 0:00:10.074632
+>>> vm.winrm('ls')
+Waiting for [Get IP] ... 0:01:03.292489
+Executing remotely on 10.0.0.1 ...
+ls
+CODE: 0
+```
