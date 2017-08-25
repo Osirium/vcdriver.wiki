@@ -16,6 +16,7 @@ The required configuration values for create are the ones in the
 >>> vm.create()
 Vcenter session opened with ID 52d75977-360d-0923-39ff-b914fd323d61
 Waiting for [Create virtual machine "vm_name" from template "vm_template"] ... 0:00:10.074632
+>>> vm.set_autostart()
 ```
 
 You can use any of the 4 ways of injecting the configuration to the 
@@ -24,6 +25,9 @@ create method as explained in [[Example 1|Example-1]].
 The `create` method is idempotent. That means the second time you call 
 it it won't do anything, because the virtual machine has already been 
 created.
+
+The last command will set the autostart flag on the virtual machine so
+it starts with the ESXI host.
 
 Vcdriver also lets you find virtual machines by name. As the `create` 
 method, `find` is also idempotent and won't do anything the second time
