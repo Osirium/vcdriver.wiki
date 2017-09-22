@@ -24,3 +24,17 @@ Executing remotely on 10.0.0.1 ...
 ls
 CODE: 0
 ```
+
+You can also upload small files (It's too slow for big binary files)
+
+```python
+>>> from vcdriver.vm import VirtualMachine
+>>> from vcdriver.config import load
+>>> load('path/to/vcdriver.ini')
+>>> vm = VirtualMachine(name='vm_name', template='vm_template')
+>>> vm.create()
+Vcenter session opened with ID 52d75977-360d-0923-39ff-b914fd323d61
+Waiting for [Create virtual machine "vm_name" from template "vm_template"] ... 0:00:10.074632
+>>> vm.winrm_upload(local_path='src.txt', remote_path='C:\\dest.txt')
+src.txt -> dest.txt WINRM transfer successful
+```
