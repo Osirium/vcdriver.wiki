@@ -25,7 +25,8 @@ ls
 CODE: 0
 ```
 
-You can also upload small files (It's too slow for big binary files)
+You can also upload small files (It's too slow for big binary files).
+At the moment, this feature only works for Python 2.
 
 ```python
 >>> from vcdriver.vm import VirtualMachine
