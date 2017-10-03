@@ -37,5 +37,5 @@ At the moment, this feature only works for Python 2.
 Vcenter session opened with ID 52d75977-360d-0923-39ff-b914fd323d61
 Waiting for [Create virtual machine "vm_name" from template "vm_template"] ... 0:00:10.074632
 >>> vm.winrm_upload(local_path='src.txt', remote_path='C:\\dest.txt')
-src.txt -> dest.txt WINRM transfer successful
+Copying "src.txt" to "C:\dest.txt" ... [==============================] 100 %
 ```
