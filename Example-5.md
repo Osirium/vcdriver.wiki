@@ -20,4 +20,6 @@ Waiting for [Get IP] ... 0:01:03.292489
 [admin@10.0.0.1] run: ls
 >>> vm.ssh('ls', use_sudo=True)
 [admin@10.0.0.1] sudo: ls
+>>> vm.ssh('ls', quiet=True)
+>>> 
 ```
