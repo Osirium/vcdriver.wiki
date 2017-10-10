@@ -1,4 +1,4 @@
-Welcome to vcdriver documentation v3.6.0
+Welcome to vcdriver documentation v3.8.0
 
 ## Quick start guide
 - [Example 1: Setting up vcdriver](Example-1)
