@@ -5,7 +5,7 @@ corresponding configuration values you can find in the `[Virtual Machine
 Remote Management]` section of the configuration (See 
 [[Example 1|Example-1]]).
 
-You can use `sudo` mode, as per the example.
+You can use the `use_sudo` and `quiet` modes, as per the example.
 
 ```python
 >>> from vcdriver.vm import VirtualMachine
